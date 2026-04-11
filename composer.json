@@ -1,0 +1,31 @@
+{
+    "name": "vicistack/vicidial-call-recording",
+    "description": "VICIdial Call Recording: Storage, Compliance & Archival",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "vicidial",
+        "asterisk",
+        "call-center",
+        "voip",
+        "predictive-dialer",
+        "vicidial",
+        "call",
+        "recording"
+    ],
+    "homepage": "https://vicistack.com/blog/vicidial-call-recording/",
+    "authors": [
+        {
+            "name": "ViciStack",
+            "homepage": "https://vicistack.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4"
+    },
+    "autoload": {
+        "psr-4": {
+            "ViciStack\\VicidialCallRecording\\": "src/"
+        }
+    }
+}
